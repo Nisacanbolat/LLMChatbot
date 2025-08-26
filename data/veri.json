@@ -1,0 +1,42 @@
+{
+  "company_info": {
+    "name": "IC İbrahim Çeçen Yatırım Holding A.Ş.",
+    "description": "1969 yılında kurulan IC Holding; inşaat, enerji, turizm, sanayi ve altyapı sektörlerinde faaliyet göstermektedir."
+  },
+  "contact": {
+    "phone": "+90 312 417 94 40",
+    "email": "info@icholding.com.tr"
+  },
+  "faq": [
+    {
+      "question": "IC Holding ne zaman kuruldu?",
+      "answer": "IC Holding 1969 yılında kurulmuştur.",
+      "keywords": ["kuruluş", "başlangıç", "tarih", "1969"]
+    },
+    {
+      "question": "IC Holding hangi sektörlerde faaliyet göstermektedir?",
+      "answer": "IC Holding; inşaat, enerji, turizm, sanayi ve altyapı sektörlerinde faaliyet göstermektedir.",
+      "keywords": ["sektör", "faaliyet", "alan", "çalışma"]
+    },
+    {
+      "question": "IC Holding'in genel merkez adresi nedir?",
+      "answer": "Genel merkez adresi: Kızılırmak Sok. No:31, Kızılay, Ankara, Türkiye.",
+      "keywords": ["adres", "genel merkez", "konum", "ankara"]
+    },
+    {
+      "question": "IC Holding'e nasıl ulaşabilirim?",
+      "answer": "Telefon: +90 312 417 94 40, E-posta: info@icholding.com.tr",
+      "keywords": ["iletişim", "telefon", "e-posta", "ulaş"]
+    },
+    {
+      "question": "IC Holding hangi grup şirketlerine sahiptir?",
+      "answer": "Grup şirketleri: IC İçtaş İnşaat, IC İçtaş Enerji, IC Altyapı, Treysan Prefabrik, IC Hotels, IC İçtur, Karasu Port, Çeşme Marina, Zafer Airport.",
+      "keywords": ["şirket", "grup", "bağlı", "iştirak"]
+    },
+    {
+      "question": "IC Holding'in çalışan sayısı kaçtır?",
+      "answer": "IC Holding 2021–2022 sürdürülebilirlik raporuna göre 22.640 çalışana sahiptir.",
+      "keywords": ["çalışan", "personel", "sayı", "istihdam"]
+    }
+  ]
+}
